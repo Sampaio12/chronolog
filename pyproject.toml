@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronolog"
+version = "1.0.0"
+description = "Local time tracker for freelancers and small teams: projects, timers, billable rates, earnings and reports. No account, no cloud, zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Marcelo Sampaio Rego"}]
+requires-python = ">=3.10"
+keywords = ["time-tracking", "freelancer", "cli", "productivity", "billing", "timer"]
+
+[project.scripts]
+chronolog = "chronolog.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chronolog*"]

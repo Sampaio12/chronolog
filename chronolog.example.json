@@ -1,0 +1,5 @@
+{
+  "database": "chronolog.json",
+  "currency_note": "rates are plain numbers in your own currency; ChronoLog never converts currencies",
+  "max_entry_hours": 168
+}
