@@ -1,0 +1,6 @@
+$ chronolog demo
+demo: total 4h 45m, billable 3h 45m, earnings 225.00
+$ chronolog stats
+total: 4h 45m  billable: 3h 45m  earnings: 225.00  entries: 3
+  Support: 1h 00m (1 entries, 0.00)
+  Website Redesign: 3h 45m (2 entries, 225.00)
